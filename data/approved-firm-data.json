@@ -44,6 +44,27 @@
       "approvedAt": "2026-11-06T17:36:25.972640+00:00"
     },
     {
+      "key": "legends-trading-elite-100k",
+      "values": {
+        "eval_cost_usd": "200"
+      },
+      "approvedAt": "2026-11-30T08:37:19.543283+00:00"
+    },
+    {
+      "key": "legends-trading-elite-150k",
+      "values": {
+        "eval_cost_usd": "270"
+      },
+      "approvedAt": "2026-11-30T08:37:19.543283+00:00"
+    },
+    {
+      "key": "legends-trading-elite-50k",
+      "values": {
+        "eval_cost_usd": "120"
+      },
+      "approvedAt": "2026-11-30T08:37:19.543283+00:00"
+    },
+    {
       "key": "mffu-rapid-eod-25k",
       "values": {
         "eval_cost_usd": "162"
