@@ -65,6 +65,76 @@
       "approvedAt": "2026-12-02T02:54:33.305429+00:00"
     },
     {
+      "key": "ffn-max-standard-100k",
+      "values": {
+        "eval_cost_usd": "353"
+      },
+      "approvedAt": "2026-12-04T20:57:13.349287+00:00"
+    },
+    {
+      "key": "ffn-max-standard-150k",
+      "values": {
+        "eval_cost_usd": "413"
+      },
+      "approvedAt": "2026-12-04T20:57:13.349287+00:00"
+    },
+    {
+      "key": "ffn-max-standard-250k",
+      "values": {
+        "eval_cost_usd": "663"
+      },
+      "approvedAt": "2026-12-04T20:57:13.349287+00:00"
+    },
+    {
+      "key": "ffn-max-standard-25k",
+      "values": {
+        "eval_cost_usd": "153"
+      },
+      "approvedAt": "2026-12-04T20:57:13.349287+00:00"
+    },
+    {
+      "key": "ffn-max-standard-50k",
+      "values": {
+        "eval_cost_usd": "183"
+      },
+      "approvedAt": "2026-12-04T20:57:13.349287+00:00"
+    },
+    {
+      "key": "ffn-steady-100k",
+      "values": {
+        "eval_cost_usd": "313"
+      },
+      "approvedAt": "2026-12-04T20:57:13.349287+00:00"
+    },
+    {
+      "key": "ffn-steady-150k",
+      "values": {
+        "eval_cost_usd": "590"
+      },
+      "approvedAt": "2026-12-04T20:57:13.349287+00:00"
+    },
+    {
+      "key": "ffn-steady-250k",
+      "values": {
+        "eval_cost_usd": "755"
+      },
+      "approvedAt": "2026-12-04T20:57:13.349287+00:00"
+    },
+    {
+      "key": "ffn-steady-25k",
+      "values": {
+        "eval_cost_usd": "154"
+      },
+      "approvedAt": "2026-12-04T20:57:13.349287+00:00"
+    },
+    {
+      "key": "ffn-steady-50k",
+      "values": {
+        "eval_cost_usd": "234"
+      },
+      "approvedAt": "2026-12-04T20:57:13.349287+00:00"
+    },
+    {
       "key": "legends-trading-elite-100k",
       "values": {
         "eval_cost_usd": "200"
