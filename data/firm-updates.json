@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T20:40:07.767567+00:00",
+  "generatedAt": "2026-12-07T08:28:25.269527+00:00",
   "patches": [
     {
       "key": "fundednext-futures-flex-50k",
@@ -18,11 +18,11 @@
         "discount_pct": "47",
         "discounted_eval_usd": "74.99"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://fundednext.com/",
       "evidence": "FundedNext Flex 50K, regular 141.99, code FNFLEX 47% OFF, package 'flex' variant 'default'",
-      "sha256": "86802a6e4a3d07e9988967c098beb9f4b5e79b07cd8bd51b46c8138510a9b5ab"
+      "sha256": "d55a92b02e2f90c812b98a565f9d5167890dc10617ed388e69f0a3ad3ba0e69f"
     },
     {
       "key": "fundednext-futures-flex-100k",
@@ -40,11 +40,11 @@
         "discount_pct": "47",
         "discounted_eval_usd": "144.99"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://fundednext.com/",
       "evidence": "FundedNext Flex 100K, regular 273.99, code FNFLEX 47% OFF, package 'flex' variant 'default'",
-      "sha256": "86802a6e4a3d07e9988967c098beb9f4b5e79b07cd8bd51b46c8138510a9b5ab"
+      "sha256": "d55a92b02e2f90c812b98a565f9d5167890dc10617ed388e69f0a3ad3ba0e69f"
     },
     {
       "key": "fundednext-futures-flex-150k",
@@ -62,11 +62,11 @@
         "discount_pct": "47",
         "discounted_eval_usd": "259.99"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://fundednext.com/",
       "evidence": "FundedNext Flex 150K, regular 490.99, code FNFLEX 47% OFF, package 'flex' variant 'default'",
-      "sha256": "86802a6e4a3d07e9988967c098beb9f4b5e79b07cd8bd51b46c8138510a9b5ab"
+      "sha256": "d55a92b02e2f90c812b98a565f9d5167890dc10617ed388e69f0a3ad3ba0e69f"
     },
     {
       "key": "ffn-max-standard-25k",
@@ -85,11 +85,11 @@
         "discount_pct": "60",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://www.fundedfuturesnetwork.com/",
       "evidence": "Funded Futures $25K MAX Standard Account, regular 153, coupons by feed: cqg NEXUS 60%, dxfeed NEXUS 50%, rithmic NEXUS 50%; best NEXUS 60% on cqg",
-      "sha256": "38e70a21dff11795eb127fcbb309cb473dca89b67d2de27cfa40f040af339261"
+      "sha256": "62d4822c0726753d1718d0ba7231270649ecc1fc5bf9cec9c7b213e52416c711"
     },
     {
       "key": "ffn-max-standard-50k",
@@ -108,11 +108,11 @@
         "discount_pct": "60",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://www.fundedfuturesnetwork.com/",
       "evidence": "Funded Futures $50K MAX Standard Account, regular 183, coupons by feed: cqg NEXUS 60%, dxfeed NEXUS 50%, rithmic NEXUS 50%; best NEXUS 60% on cqg",
-      "sha256": "38e70a21dff11795eb127fcbb309cb473dca89b67d2de27cfa40f040af339261"
+      "sha256": "62d4822c0726753d1718d0ba7231270649ecc1fc5bf9cec9c7b213e52416c711"
     },
     {
       "key": "ffn-max-standard-100k",
@@ -131,11 +131,11 @@
         "discount_pct": "60",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://www.fundedfuturesnetwork.com/",
       "evidence": "Funded Futures $100K MAX Standard Account, regular 353, coupons by feed: cqg NEXUS 60%, dxfeed NEXUS 50%, rithmic NEXUS 50%; best NEXUS 60% on cqg",
-      "sha256": "38e70a21dff11795eb127fcbb309cb473dca89b67d2de27cfa40f040af339261"
+      "sha256": "62d4822c0726753d1718d0ba7231270649ecc1fc5bf9cec9c7b213e52416c711"
     },
     {
       "key": "ffn-max-standard-150k",
@@ -154,11 +154,11 @@
         "discount_pct": "60",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://www.fundedfuturesnetwork.com/",
       "evidence": "Funded Futures $150K MAX Standard Account, regular 413, coupons by feed: cqg NEXUS 60%, dxfeed NEXUS 50%, rithmic NEXUS 50%; best NEXUS 60% on cqg",
-      "sha256": "38e70a21dff11795eb127fcbb309cb473dca89b67d2de27cfa40f040af339261"
+      "sha256": "62d4822c0726753d1718d0ba7231270649ecc1fc5bf9cec9c7b213e52416c711"
     },
     {
       "key": "ffn-max-standard-250k",
@@ -177,11 +177,11 @@
         "discount_pct": "60",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://www.fundedfuturesnetwork.com/",
       "evidence": "Funded Futures $250K MAX Standard Account, regular 663, coupons by feed: cqg NEXUS 60%, dxfeed NEXUS 50%, rithmic NEXUS 50%; best NEXUS 60% on cqg",
-      "sha256": "38e70a21dff11795eb127fcbb309cb473dca89b67d2de27cfa40f040af339261"
+      "sha256": "62d4822c0726753d1718d0ba7231270649ecc1fc5bf9cec9c7b213e52416c711"
     },
     {
       "key": "ffn-steady-25k",
@@ -200,11 +200,11 @@
         "discount_pct": "60",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://www.fundedfuturesnetwork.com/",
       "evidence": "Funded Futures $25K STEADY Account, regular 154, coupons by feed: cqg NEXUS 60%, dxfeed NEXUS 50%, rithmic NEXUS 50%; best NEXUS 60% on cqg",
-      "sha256": "38e70a21dff11795eb127fcbb309cb473dca89b67d2de27cfa40f040af339261"
+      "sha256": "62d4822c0726753d1718d0ba7231270649ecc1fc5bf9cec9c7b213e52416c711"
     },
     {
       "key": "ffn-steady-50k",
@@ -223,11 +223,11 @@
         "discount_pct": "60",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://www.fundedfuturesnetwork.com/",
       "evidence": "Funded Futures $50K STEADY Account, regular 234, coupons by feed: cqg NEXUS 60%, dxfeed NEXUS 50%, rithmic NEXUS 50%; best NEXUS 60% on cqg",
-      "sha256": "38e70a21dff11795eb127fcbb309cb473dca89b67d2de27cfa40f040af339261"
+      "sha256": "62d4822c0726753d1718d0ba7231270649ecc1fc5bf9cec9c7b213e52416c711"
     },
     {
       "key": "ffn-steady-100k",
@@ -246,11 +246,11 @@
         "discount_pct": "60",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://www.fundedfuturesnetwork.com/",
       "evidence": "Funded Futures $100K STEADY Account, regular 313, coupons by feed: cqg NEXUS 60%, dxfeed NEXUS 50%, rithmic NEXUS 50%; best NEXUS 60% on cqg",
-      "sha256": "38e70a21dff11795eb127fcbb309cb473dca89b67d2de27cfa40f040af339261"
+      "sha256": "62d4822c0726753d1718d0ba7231270649ecc1fc5bf9cec9c7b213e52416c711"
     },
     {
       "key": "ffn-steady-150k",
@@ -269,11 +269,11 @@
         "discount_pct": "60",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://www.fundedfuturesnetwork.com/",
       "evidence": "Funded Futures $150K STEADY Account, regular 590, coupons by feed: cqg NEXUS 60%, dxfeed NEXUS 50%, rithmic NEXUS 50%; best NEXUS 60% on cqg",
-      "sha256": "38e70a21dff11795eb127fcbb309cb473dca89b67d2de27cfa40f040af339261"
+      "sha256": "62d4822c0726753d1718d0ba7231270649ecc1fc5bf9cec9c7b213e52416c711"
     },
     {
       "key": "ffn-steady-250k",
@@ -292,11 +292,11 @@
         "discount_pct": "60",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://www.fundedfuturesnetwork.com/",
       "evidence": "Funded Futures $250K STEADY Account, regular 755, coupons by feed: cqg NEXUS 60%, dxfeed NEXUS 50%, rithmic NEXUS 50%; best NEXUS 60% on cqg",
-      "sha256": "38e70a21dff11795eb127fcbb309cb473dca89b67d2de27cfa40f040af339261"
+      "sha256": "62d4822c0726753d1718d0ba7231270649ecc1fc5bf9cec9c7b213e52416c711"
     },
     {
       "key": "launch-50k",
@@ -312,11 +312,11 @@
       "values": {
         "activation_fee_usd": "99"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://blusky.pro/",
       "evidence": "BluSky Launch 50k (launch), price 59, was -, discount '' 0%, at launch 99",
-      "sha256": "efc88c486296c77b8f6155ae1bfc9b625c6ca0e84bf46c8adeccec103d0ac8b8"
+      "sha256": "dfa9f5fc2d939e4c0381087c07a0ceea264007f9015181d422de9d702c26bd20"
     },
     {
       "key": "launch-100k",
@@ -332,11 +332,11 @@
       "values": {
         "activation_fee_usd": "149"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://blusky.pro/",
       "evidence": "BluSky Launch 100k (launch), price 69, was -, discount '' 0%, at launch 149",
-      "sha256": "efc88c486296c77b8f6155ae1bfc9b625c6ca0e84bf46c8adeccec103d0ac8b8"
+      "sha256": "dfa9f5fc2d939e4c0381087c07a0ceea264007f9015181d422de9d702c26bd20"
     },
     {
       "key": "launch-200k-static",
@@ -352,11 +352,11 @@
       "values": {
         "activation_fee_usd": "179"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://blusky.pro/",
       "evidence": "BluSky Launch 200k (launch), price 79, was -, discount '' 0%, at launch 179",
-      "sha256": "efc88c486296c77b8f6155ae1bfc9b625c6ca0e84bf46c8adeccec103d0ac8b8"
+      "sha256": "dfa9f5fc2d939e4c0381087c07a0ceea264007f9015181d422de9d702c26bd20"
     },
     {
       "key": "propel-25k",
@@ -377,11 +377,11 @@
         "discount_pct": "30",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://blusky.pro/",
       "evidence": "BluSky Propel 25k (premium), price 105, was 150, discount 'USE CODE: 30OFF' 30%, at launch 0",
-      "sha256": "efc88c486296c77b8f6155ae1bfc9b625c6ca0e84bf46c8adeccec103d0ac8b8"
+      "sha256": "dfa9f5fc2d939e4c0381087c07a0ceea264007f9015181d422de9d702c26bd20"
     },
     {
       "key": "propel-50k",
@@ -402,11 +402,11 @@
         "discount_pct": "30",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://blusky.pro/",
       "evidence": "BluSky Propel 50k (premium), price 112, was 160, discount 'USE CODE: 30OFF' 30%, at launch 0",
-      "sha256": "efc88c486296c77b8f6155ae1bfc9b625c6ca0e84bf46c8adeccec103d0ac8b8"
+      "sha256": "dfa9f5fc2d939e4c0381087c07a0ceea264007f9015181d422de9d702c26bd20"
     },
     {
       "key": "propel-100k",
@@ -427,11 +427,11 @@
         "discount_pct": "30",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://blusky.pro/",
       "evidence": "BluSky Propel 100k (premium), price 154, was 220, discount 'USE CODE: 30OFF' 30%, at launch 0",
-      "sha256": "efc88c486296c77b8f6155ae1bfc9b625c6ca0e84bf46c8adeccec103d0ac8b8"
+      "sha256": "dfa9f5fc2d939e4c0381087c07a0ceea264007f9015181d422de9d702c26bd20"
     },
     {
       "key": "propel-150k-static",
@@ -452,11 +452,11 @@
         "discount_pct": "30",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://blusky.pro/",
       "evidence": "BluSky Propel 150k (premium), price 119, was 170, discount 'USE CODE: 30OFF' 30%, at launch 0",
-      "sha256": "efc88c486296c77b8f6155ae1bfc9b625c6ca0e84bf46c8adeccec103d0ac8b8"
+      "sha256": "dfa9f5fc2d939e4c0381087c07a0ceea264007f9015181d422de9d702c26bd20"
     },
     {
       "key": "propel-200k-static",
@@ -477,11 +477,11 @@
         "discount_pct": "30",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://blusky.pro/",
       "evidence": "BluSky Propel 200k (premium), price 189, was 270, discount 'USE CODE: 30OFF' 30%, at launch 0",
-      "sha256": "efc88c486296c77b8f6155ae1bfc9b625c6ca0e84bf46c8adeccec103d0ac8b8"
+      "sha256": "dfa9f5fc2d939e4c0381087c07a0ceea264007f9015181d422de9d702c26bd20"
     },
     {
       "key": "propel-300k-static",
@@ -502,11 +502,11 @@
         "discount_pct": "30",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://blusky.pro/",
       "evidence": "BluSky Propel 300k (premium), price 224, was 320, discount 'USE CODE: 30OFF' 30%, at launch 0",
-      "sha256": "efc88c486296c77b8f6155ae1bfc9b625c6ca0e84bf46c8adeccec103d0ac8b8"
+      "sha256": "dfa9f5fc2d939e4c0381087c07a0ceea264007f9015181d422de9d702c26bd20"
     },
     {
       "key": "orbit-50k",
@@ -524,11 +524,11 @@
         "activation_fee_usd": "0",
         "eval_cost_usd": "199"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://blusky.pro/",
       "evidence": "BluSky Orbit 50k (orbit), price 199, was -, discount '' 0%, at launch 0",
-      "sha256": "efc88c486296c77b8f6155ae1bfc9b625c6ca0e84bf46c8adeccec103d0ac8b8"
+      "sha256": "dfa9f5fc2d939e4c0381087c07a0ceea264007f9015181d422de9d702c26bd20"
     },
     {
       "key": "orbit-100k",
@@ -546,11 +546,11 @@
         "activation_fee_usd": "0",
         "eval_cost_usd": "299"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://blusky.pro/",
       "evidence": "BluSky Orbit 100k (orbit), price 299, was -, discount '' 0%, at launch 0",
-      "sha256": "efc88c486296c77b8f6155ae1bfc9b625c6ca0e84bf46c8adeccec103d0ac8b8"
+      "sha256": "dfa9f5fc2d939e4c0381087c07a0ceea264007f9015181d422de9d702c26bd20"
     },
     {
       "key": "orbit-150k",
@@ -568,11 +568,11 @@
         "activation_fee_usd": "0",
         "eval_cost_usd": "419"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://blusky.pro/",
       "evidence": "BluSky Orbit 150k (orbit), price 419, was -, discount '' 0%, at launch 0",
-      "sha256": "efc88c486296c77b8f6155ae1bfc9b625c6ca0e84bf46c8adeccec103d0ac8b8"
+      "sha256": "dfa9f5fc2d939e4c0381087c07a0ceea264007f9015181d422de9d702c26bd20"
     },
     {
       "key": "orbit-200k-static",
@@ -590,11 +590,11 @@
         "activation_fee_usd": "0",
         "eval_cost_usd": "419"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://blusky.pro/",
       "evidence": "BluSky Orbit 200k (orbit), price 419, was -, discount '' 0%, at launch 0",
-      "sha256": "efc88c486296c77b8f6155ae1bfc9b625c6ca0e84bf46c8adeccec103d0ac8b8"
+      "sha256": "dfa9f5fc2d939e4c0381087c07a0ceea264007f9015181d422de9d702c26bd20"
     },
     {
       "key": "instant-direct-3-5k",
@@ -612,11 +612,11 @@
         "activation_fee_usd": "0",
         "eval_cost_usd": "749"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://blusky.pro/",
       "evidence": "BluSky Instant Funding 3.5k (instant), price 749, was -, discount '' 0%, at launch 0",
-      "sha256": "efc88c486296c77b8f6155ae1bfc9b625c6ca0e84bf46c8adeccec103d0ac8b8"
+      "sha256": "dfa9f5fc2d939e4c0381087c07a0ceea264007f9015181d422de9d702c26bd20"
     },
     {
       "key": "instant-sim-50k",
@@ -634,11 +634,11 @@
         "activation_fee_usd": "0",
         "eval_cost_usd": "599"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://blusky.pro/",
       "evidence": "BluSky Instant Funding 50k (instant), price 599, was -, discount '' 0%, at launch 0",
-      "sha256": "efc88c486296c77b8f6155ae1bfc9b625c6ca0e84bf46c8adeccec103d0ac8b8"
+      "sha256": "dfa9f5fc2d939e4c0381087c07a0ceea264007f9015181d422de9d702c26bd20"
     },
     {
       "key": "alpha-zero-25k",
@@ -657,11 +657,11 @@
         "discount_pct": "40",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://alpha-futures.com/",
       "evidence": "Alpha Futures 25K Zero Eval, regular 89, code ALPHA40 40%",
-      "sha256": "800a3bc10582ce4a43ad4fe0dda0b360d8ad26bef1b1a48e36f28032af40960f"
+      "sha256": "05c30d745dacabd85c5b55f35f4561166eab14df697d8cc51d10ad4969412723"
     },
     {
       "key": "alpha-zero-50k",
@@ -680,11 +680,11 @@
         "discount_pct": "40",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://alpha-futures.com/",
       "evidence": "Alpha Futures 50K Zero Eval, regular 169, code ALPHA40 40%",
-      "sha256": "800a3bc10582ce4a43ad4fe0dda0b360d8ad26bef1b1a48e36f28032af40960f"
+      "sha256": "05c30d745dacabd85c5b55f35f4561166eab14df697d8cc51d10ad4969412723"
     },
     {
       "key": "alpha-zero-100k",
@@ -703,11 +703,11 @@
         "discount_pct": "40",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://alpha-futures.com/",
       "evidence": "Alpha Futures 100K Zero Eval, regular 279, code ALPHA40 40%",
-      "sha256": "800a3bc10582ce4a43ad4fe0dda0b360d8ad26bef1b1a48e36f28032af40960f"
+      "sha256": "05c30d745dacabd85c5b55f35f4561166eab14df697d8cc51d10ad4969412723"
     },
     {
       "key": "alpha-standard-50k",
@@ -726,11 +726,11 @@
         "discount_pct": "50",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://alpha-futures.com/",
       "evidence": "Alpha Futures 50K Standard Eval, regular 129, code ALPHA50 50%",
-      "sha256": "800a3bc10582ce4a43ad4fe0dda0b360d8ad26bef1b1a48e36f28032af40960f"
+      "sha256": "05c30d745dacabd85c5b55f35f4561166eab14df697d8cc51d10ad4969412723"
     },
     {
       "key": "alpha-standard-100k",
@@ -749,11 +749,11 @@
         "discount_pct": "50",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://alpha-futures.com/",
       "evidence": "Alpha Futures 100K Standard Eval, regular 239, code ALPHA50 50%",
-      "sha256": "800a3bc10582ce4a43ad4fe0dda0b360d8ad26bef1b1a48e36f28032af40960f"
+      "sha256": "05c30d745dacabd85c5b55f35f4561166eab14df697d8cc51d10ad4969412723"
     },
     {
       "key": "alpha-standard-150k",
@@ -772,11 +772,11 @@
         "discount_pct": "50",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://alpha-futures.com/",
       "evidence": "Alpha Futures 150K Standard Eval, regular 349, code ALPHA50 50%",
-      "sha256": "800a3bc10582ce4a43ad4fe0dda0b360d8ad26bef1b1a48e36f28032af40960f"
+      "sha256": "05c30d745dacabd85c5b55f35f4561166eab14df697d8cc51d10ad4969412723"
     },
     {
       "key": "alpha-advanced-50k",
@@ -795,11 +795,11 @@
         "discount_pct": "50",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://alpha-futures.com/",
       "evidence": "Alpha Futures 50K Advanced Eval, regular 209, code ALPHA50 50%",
-      "sha256": "800a3bc10582ce4a43ad4fe0dda0b360d8ad26bef1b1a48e36f28032af40960f"
+      "sha256": "05c30d745dacabd85c5b55f35f4561166eab14df697d8cc51d10ad4969412723"
     },
     {
       "key": "alpha-advanced-100k",
@@ -818,11 +818,11 @@
         "discount_pct": "50",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://alpha-futures.com/",
       "evidence": "Alpha Futures 100K Advanced Eval, regular 349, code ALPHA50 50%",
-      "sha256": "800a3bc10582ce4a43ad4fe0dda0b360d8ad26bef1b1a48e36f28032af40960f"
+      "sha256": "05c30d745dacabd85c5b55f35f4561166eab14df697d8cc51d10ad4969412723"
     },
     {
       "key": "alpha-advanced-150k",
@@ -841,11 +841,11 @@
         "discount_pct": "50",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://alpha-futures.com/",
       "evidence": "Alpha Futures 150K Advanced Eval, regular 489, code ALPHA50 50%",
-      "sha256": "800a3bc10582ce4a43ad4fe0dda0b360d8ad26bef1b1a48e36f28032af40960f"
+      "sha256": "05c30d745dacabd85c5b55f35f4561166eab14df697d8cc51d10ad4969412723"
     },
     {
       "key": "alpha-direct-25k",
@@ -864,11 +864,11 @@
         "discount_pct": "50",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://alpha-futures.com/",
       "evidence": "Alpha Futures 25K Direct Qualified, regular 349, code ALPHA50 50%",
-      "sha256": "800a3bc10582ce4a43ad4fe0dda0b360d8ad26bef1b1a48e36f28032af40960f"
+      "sha256": "05c30d745dacabd85c5b55f35f4561166eab14df697d8cc51d10ad4969412723"
     },
     {
       "key": "alpha-direct-50k",
@@ -887,11 +887,11 @@
         "discount_pct": "50",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://alpha-futures.com/",
       "evidence": "Alpha Futures 50K Direct Qualified, regular 519, code ALPHA50 50%",
-      "sha256": "800a3bc10582ce4a43ad4fe0dda0b360d8ad26bef1b1a48e36f28032af40960f"
+      "sha256": "05c30d745dacabd85c5b55f35f4561166eab14df697d8cc51d10ad4969412723"
     },
     {
       "key": "alpha-direct-100k",
@@ -910,11 +910,11 @@
         "discount_pct": "50",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://alpha-futures.com/",
       "evidence": "Alpha Futures 100K Direct Qualified, regular 689, code ALPHA50 50%",
-      "sha256": "800a3bc10582ce4a43ad4fe0dda0b360d8ad26bef1b1a48e36f28032af40960f"
+      "sha256": "05c30d745dacabd85c5b55f35f4561166eab14df697d8cc51d10ad4969412723"
     },
     {
       "key": "alpha-direct-150k",
@@ -933,11 +933,11 @@
         "discount_pct": "50",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://alpha-futures.com/",
       "evidence": "Alpha Futures 150K Direct Qualified, regular 859, code ALPHA50 50%",
-      "sha256": "800a3bc10582ce4a43ad4fe0dda0b360d8ad26bef1b1a48e36f28032af40960f"
+      "sha256": "05c30d745dacabd85c5b55f35f4561166eab14df697d8cc51d10ad4969412723"
     },
     {
       "key": "tpt-25k",
@@ -956,11 +956,11 @@
         "discount_pct": "40",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://takeprofittrader.com/",
       "evidence": "Take Profit Trader $ 25k (id 2), price 150, discountPrice None; banner: New: 3 Plans Including An EOD Drawdown Plan! SEE DETAILS . Get 40% Off + No Activation Fee On Any Plan. Use Code: NOFEE40",
-      "sha256": "04cf19d6e50b2813b8afb6eac548de1c99cb06d42c67eb8c6556761d6ed1e084"
+      "sha256": "0503b42a8ef165940213526df5489acf0a8a09a4b25821b3e4a81cac6077e7f8"
     },
     {
       "key": "tpt-50k",
@@ -979,11 +979,11 @@
         "discount_pct": "40",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://takeprofittrader.com/",
       "evidence": "Take Profit Trader $ 50k (id 3), price 170, discountPrice None; banner: New: 3 Plans Including An EOD Drawdown Plan! SEE DETAILS . Get 40% Off + No Activation Fee On Any Plan. Use Code: NOFEE40",
-      "sha256": "04cf19d6e50b2813b8afb6eac548de1c99cb06d42c67eb8c6556761d6ed1e084"
+      "sha256": "0503b42a8ef165940213526df5489acf0a8a09a4b25821b3e4a81cac6077e7f8"
     },
     {
       "key": "tpt-75k",
@@ -1002,11 +1002,11 @@
         "discount_pct": "40",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://takeprofittrader.com/",
       "evidence": "Take Profit Trader $ 75k (id 4), price 245, discountPrice None; banner: New: 3 Plans Including An EOD Drawdown Plan! SEE DETAILS . Get 40% Off + No Activation Fee On Any Plan. Use Code: NOFEE40",
-      "sha256": "04cf19d6e50b2813b8afb6eac548de1c99cb06d42c67eb8c6556761d6ed1e084"
+      "sha256": "0503b42a8ef165940213526df5489acf0a8a09a4b25821b3e4a81cac6077e7f8"
     },
     {
       "key": "tpt-100k",
@@ -1025,11 +1025,11 @@
         "discount_pct": "40",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://takeprofittrader.com/",
       "evidence": "Take Profit Trader $ 100k (id 5), price 330, discountPrice None; banner: New: 3 Plans Including An EOD Drawdown Plan! SEE DETAILS . Get 40% Off + No Activation Fee On Any Plan. Use Code: NOFEE40",
-      "sha256": "04cf19d6e50b2813b8afb6eac548de1c99cb06d42c67eb8c6556761d6ed1e084"
+      "sha256": "0503b42a8ef165940213526df5489acf0a8a09a4b25821b3e4a81cac6077e7f8"
     },
     {
       "key": "tpt-150k",
@@ -1048,11 +1048,11 @@
         "discount_pct": "40",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://takeprofittrader.com/",
       "evidence": "Take Profit Trader $ 150k (id 6), price 360, discountPrice None; banner: New: 3 Plans Including An EOD Drawdown Plan! SEE DETAILS . Get 40% Off + No Activation Fee On Any Plan. Use Code: NOFEE40",
-      "sha256": "04cf19d6e50b2813b8afb6eac548de1c99cb06d42c67eb8c6556761d6ed1e084"
+      "sha256": "0503b42a8ef165940213526df5489acf0a8a09a4b25821b3e4a81cac6077e7f8"
     },
     {
       "key": "topone-elite-daily-25k",
@@ -1071,8 +1071,8 @@
         "discount_pct": "45",
         "discounted_eval_usd": "98"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://toponefutures.com/",
       "evidence": "Top One Elite 25K, regular 178, sale 98, code XMAS 45%",
       "sha256": "3926b03cfc8408e2f2f594a50216dfe3f8718faf355d4021ad85a9062c824d05"
@@ -1094,8 +1094,8 @@
         "discount_pct": "45",
         "discounted_eval_usd": "120"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://toponefutures.com/",
       "evidence": "Top One Elite 50K, regular 218, sale 120, code XMAS 45%",
       "sha256": "3926b03cfc8408e2f2f594a50216dfe3f8718faf355d4021ad85a9062c824d05"
@@ -1117,8 +1117,8 @@
         "discount_pct": "45",
         "discounted_eval_usd": "219"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://toponefutures.com/",
       "evidence": "Top One Elite 100K, regular 398, sale 219, code XMAS 45%",
       "sha256": "3926b03cfc8408e2f2f594a50216dfe3f8718faf355d4021ad85a9062c824d05"
@@ -1140,8 +1140,8 @@
         "discount_pct": "45",
         "discounted_eval_usd": "302"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://toponefutures.com/",
       "evidence": "Top One Elite 150K, regular 549, sale 302, code XMAS 45%",
       "sha256": "3926b03cfc8408e2f2f594a50216dfe3f8718faf355d4021ad85a9062c824d05"
@@ -1163,8 +1163,8 @@
         "discount_pct": "40",
         "discounted_eval_usd": "251"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://toponefutures.com/",
       "evidence": "Top One Instant Sim Funded 25K, regular 419, sale 251, code XMAS 40%",
       "sha256": "3926b03cfc8408e2f2f594a50216dfe3f8718faf355d4021ad85a9062c824d05"
@@ -1186,8 +1186,8 @@
         "discount_pct": "40",
         "discounted_eval_usd": "407"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://toponefutures.com/",
       "evidence": "Top One Instant Sim Funded 50K, regular 679, sale 407, code XMAS 40%",
       "sha256": "3926b03cfc8408e2f2f594a50216dfe3f8718faf355d4021ad85a9062c824d05"
@@ -1209,8 +1209,8 @@
         "discount_pct": "30",
         "discounted_eval_usd": "575"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://toponefutures.com/",
       "evidence": "Top One Instant Sim Funded 100K, regular 821, sale 575, code XMAS 30%",
       "sha256": "3926b03cfc8408e2f2f594a50216dfe3f8718faf355d4021ad85a9062c824d05"
@@ -1232,8 +1232,8 @@
         "discount_pct": "30",
         "discounted_eval_usd": "657"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://toponefutures.com/",
       "evidence": "Top One Instant Sim Funded 150K, regular 939, sale 657, code XMAS 30%",
       "sha256": "3926b03cfc8408e2f2f594a50216dfe3f8718faf355d4021ad85a9062c824d05"
@@ -1255,8 +1255,8 @@
         "discount_pct": "50",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://toponefutures.com/",
       "evidence": "Top One Ignite Instant Funding 25K, regular 218, sale 109, code XMAS 50%",
       "sha256": "3926b03cfc8408e2f2f594a50216dfe3f8718faf355d4021ad85a9062c824d05"
@@ -1278,8 +1278,8 @@
         "discount_pct": "50",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://toponefutures.com/",
       "evidence": "Top One Ignite Instant Funding 50K, regular 398, sale 199, code XMAS 50%",
       "sha256": "3926b03cfc8408e2f2f594a50216dfe3f8718faf355d4021ad85a9062c824d05"
@@ -1301,8 +1301,8 @@
         "discount_pct": "50",
         "discounted_eval_usd": "282"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://toponefutures.com/",
       "evidence": "Top One Ignite Instant Funding 100K, regular 563, sale 282, code XMAS 50%",
       "sha256": "3926b03cfc8408e2f2f594a50216dfe3f8718faf355d4021ad85a9062c824d05"
@@ -1324,8 +1324,8 @@
         "discount_pct": "60",
         "discounted_eval_usd": "39"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://tradeday.com/",
       "evidence": "TradeDay Quick Pay Intraday 25k, regular 99, sale 39, code SALE60 60%, platforms agree",
       "sha256": "d69184b753aaaa7ac94cd50254e896a950a294ae9259653fb022715c17defec2"
@@ -1347,8 +1347,8 @@
         "discount_pct": "60",
         "discounted_eval_usd": "49"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://tradeday.com/",
       "evidence": "TradeDay Quick Pay Intraday 50k, regular 124, sale 49, code SALE60 60%, platforms agree",
       "sha256": "d69184b753aaaa7ac94cd50254e896a950a294ae9259653fb022715c17defec2"
@@ -1370,8 +1370,8 @@
         "discount_pct": "60",
         "discounted_eval_usd": "99"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://tradeday.com/",
       "evidence": "TradeDay Quick Pay Intraday 100k, regular 248, sale 99, code SALE60 60%, platforms agree",
       "sha256": "d69184b753aaaa7ac94cd50254e896a950a294ae9259653fb022715c17defec2"
@@ -1393,8 +1393,8 @@
         "discount_pct": "60",
         "discounted_eval_usd": "159"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://tradeday.com/",
       "evidence": "TradeDay Quick Pay Intraday 150k, regular 398, sale 159, code SALE60 60%, platforms agree",
       "sha256": "d69184b753aaaa7ac94cd50254e896a950a294ae9259653fb022715c17defec2"
@@ -1416,8 +1416,8 @@
         "discount_pct": "60",
         "discounted_eval_usd": "69"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://tradeday.com/",
       "evidence": "TradeDay Quick Pay End of Day 50k, regular 174, sale 69, code SALE60 60%, platforms agree",
       "sha256": "d69184b753aaaa7ac94cd50254e896a950a294ae9259653fb022715c17defec2"
@@ -1439,8 +1439,8 @@
         "discount_pct": "60",
         "discounted_eval_usd": "119"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://tradeday.com/",
       "evidence": "TradeDay Quick Pay End of Day 100k, regular 298, sale 119, code SALE60 60%, platforms agree",
       "sha256": "d69184b753aaaa7ac94cd50254e896a950a294ae9259653fb022715c17defec2"
@@ -1462,8 +1462,8 @@
         "discount_pct": "60",
         "discounted_eval_usd": "176"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://tradeday.com/",
       "evidence": "TradeDay Quick Pay End of Day 150k, regular 440, sale 176, code SALE60 60%, platforms agree",
       "sha256": "d69184b753aaaa7ac94cd50254e896a950a294ae9259653fb022715c17defec2"
@@ -1485,8 +1485,8 @@
         "discount_pct": "60",
         "discounted_eval_usd": "69"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://tradeday.com/",
       "evidence": "TradeDay Fast Pass End of Day 25k, regular 173, sale 69, code SALE60 60%, platforms agree",
       "sha256": "d69184b753aaaa7ac94cd50254e896a950a294ae9259653fb022715c17defec2"
@@ -1508,8 +1508,8 @@
         "discount_pct": "60",
         "discounted_eval_usd": "99"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://tradeday.com/",
       "evidence": "TradeDay Fast Pass End of Day 50k, regular 248, sale 99, code SALE60 60%, platforms agree",
       "sha256": "d69184b753aaaa7ac94cd50254e896a950a294ae9259653fb022715c17defec2"
@@ -1531,8 +1531,8 @@
         "discount_pct": "60",
         "discounted_eval_usd": "199"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://tradeday.com/",
       "evidence": "TradeDay Fast Pass End of Day 100k, regular 498, sale 199, code SALE60 60%, platforms agree",
       "sha256": "d69184b753aaaa7ac94cd50254e896a950a294ae9259653fb022715c17defec2"
@@ -1554,8 +1554,8 @@
         "discount_pct": "60",
         "discounted_eval_usd": "290"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://tradeday.com/",
       "evidence": "TradeDay Fast Pass End of Day 150k, regular 725, sale 290, code SALE60 60%, platforms agree",
       "sha256": "d69184b753aaaa7ac94cd50254e896a950a294ae9259653fb022715c17defec2"
@@ -1574,11 +1574,11 @@
       "values": {
         "activation_fee_usd": "0"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://tradeify.co/",
       "evidence": "Tradeify Growth, 25000, all visible brokers agree",
-      "sha256": "b48271b28956803a10bd62d6cc2b3e40037f15c719ed3a32b09a7808c70cb94c"
+      "sha256": "6ecbfc08660b770393341c1dc059f56b1db3e8051ddcad285ee2012e75b64859"
     },
     {
       "key": "tradeify-growth-50k",
@@ -1594,11 +1594,11 @@
       "values": {
         "activation_fee_usd": "0"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://tradeify.co/",
       "evidence": "Tradeify Growth, 50000, all visible brokers agree",
-      "sha256": "b48271b28956803a10bd62d6cc2b3e40037f15c719ed3a32b09a7808c70cb94c"
+      "sha256": "6ecbfc08660b770393341c1dc059f56b1db3e8051ddcad285ee2012e75b64859"
     },
     {
       "key": "tradeify-growth-100k",
@@ -1614,11 +1614,11 @@
       "values": {
         "activation_fee_usd": "0"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://tradeify.co/",
       "evidence": "Tradeify Growth, 100000, all visible brokers agree",
-      "sha256": "b48271b28956803a10bd62d6cc2b3e40037f15c719ed3a32b09a7808c70cb94c"
+      "sha256": "6ecbfc08660b770393341c1dc059f56b1db3e8051ddcad285ee2012e75b64859"
     },
     {
       "key": "tradeify-growth-150k",
@@ -1634,11 +1634,11 @@
       "values": {
         "activation_fee_usd": "0"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://tradeify.co/",
       "evidence": "Tradeify Growth, 150000, all visible brokers agree",
-      "sha256": "b48271b28956803a10bd62d6cc2b3e40037f15c719ed3a32b09a7808c70cb94c"
+      "sha256": "6ecbfc08660b770393341c1dc059f56b1db3e8051ddcad285ee2012e75b64859"
     },
     {
       "key": "tradeify-select-25k",
@@ -1654,11 +1654,11 @@
       "values": {
         "activation_fee_usd": "0"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://tradeify.co/",
       "evidence": "Tradeify Select, 25000, all visible brokers agree",
-      "sha256": "b48271b28956803a10bd62d6cc2b3e40037f15c719ed3a32b09a7808c70cb94c"
+      "sha256": "6ecbfc08660b770393341c1dc059f56b1db3e8051ddcad285ee2012e75b64859"
     },
     {
       "key": "tradeify-select-50k",
@@ -1674,11 +1674,11 @@
       "values": {
         "activation_fee_usd": "0"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://tradeify.co/",
       "evidence": "Tradeify Select, 50000, all visible brokers agree",
-      "sha256": "b48271b28956803a10bd62d6cc2b3e40037f15c719ed3a32b09a7808c70cb94c"
+      "sha256": "6ecbfc08660b770393341c1dc059f56b1db3e8051ddcad285ee2012e75b64859"
     },
     {
       "key": "tradeify-select-100k",
@@ -1694,11 +1694,11 @@
       "values": {
         "activation_fee_usd": "0"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://tradeify.co/",
       "evidence": "Tradeify Select, 100000, all visible brokers agree",
-      "sha256": "b48271b28956803a10bd62d6cc2b3e40037f15c719ed3a32b09a7808c70cb94c"
+      "sha256": "6ecbfc08660b770393341c1dc059f56b1db3e8051ddcad285ee2012e75b64859"
     },
     {
       "key": "tradeify-select-150k",
@@ -1714,11 +1714,11 @@
       "values": {
         "activation_fee_usd": "0"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://tradeify.co/",
       "evidence": "Tradeify Select, 150000, all visible brokers agree",
-      "sha256": "b48271b28956803a10bd62d6cc2b3e40037f15c719ed3a32b09a7808c70cb94c"
+      "sha256": "6ecbfc08660b770393341c1dc059f56b1db3e8051ddcad285ee2012e75b64859"
     },
     {
       "key": "blue-guardian-reserve-25k",
@@ -1737,11 +1737,11 @@
         "discount_pct": "30",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://blueguardian.com/",
       "evidence": "Blue Guardian futures Reserve 25K, regular 72, sale 50.4, code December, all copies and platforms agree",
-      "sha256": "0389e57618c658bec9bbefb09b23bedf953d00fb70ab7bfaeba487e5adb56fb0"
+      "sha256": "a60248272ad49076b476369ac9b7d7b0ed6e30478cd7609af2db3bce473d44c0"
     },
     {
       "key": "blue-guardian-reserve-100k",
@@ -1760,11 +1760,11 @@
         "discount_pct": "30",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://blueguardian.com/",
       "evidence": "Blue Guardian futures Reserve 100K, regular 212, sale 148.4, code December, all copies and platforms agree",
-      "sha256": "0389e57618c658bec9bbefb09b23bedf953d00fb70ab7bfaeba487e5adb56fb0"
+      "sha256": "a60248272ad49076b476369ac9b7d7b0ed6e30478cd7609af2db3bce473d44c0"
     },
     {
       "key": "blue-guardian-direct-25k",
@@ -1783,11 +1783,11 @@
         "discount_pct": "30",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://blueguardian.com/",
       "evidence": "Blue Guardian futures Direct 25K, regular 292, sale 204.4, code December, all copies and platforms agree",
-      "sha256": "0389e57618c658bec9bbefb09b23bedf953d00fb70ab7bfaeba487e5adb56fb0"
+      "sha256": "a60248272ad49076b476369ac9b7d7b0ed6e30478cd7609af2db3bce473d44c0"
     },
     {
       "key": "blue-guardian-direct-150k",
@@ -1806,11 +1806,11 @@
         "discount_pct": "30",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://blueguardian.com/",
       "evidence": "Blue Guardian futures Direct 150K, regular 732, sale 512.4, code December, all copies and platforms agree",
-      "sha256": "0389e57618c658bec9bbefb09b23bedf953d00fb70ab7bfaeba487e5adb56fb0"
+      "sha256": "a60248272ad49076b476369ac9b7d7b0ed6e30478cd7609af2db3bce473d44c0"
     },
     {
       "key": "daytraders-trail-25k",
@@ -1828,8 +1828,8 @@
         "activation_fee_usd": "5",
         "min_days (Eval)": "2"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://daytraders.com/go/madprops?i=1",
       "evidence": "DayTraders Trailing 25K, single-account price",
       "sha256": "89b012e677d871e6c76f27a82289588107c009a1d7435f623a54b7153cece37a"
@@ -1850,8 +1850,8 @@
         "activation_fee_usd": "5",
         "min_days (Eval)": "2"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://daytraders.com/go/madprops?i=1",
       "evidence": "DayTraders Trailing 50K, single-account price",
       "sha256": "89b012e677d871e6c76f27a82289588107c009a1d7435f623a54b7153cece37a"
@@ -1872,8 +1872,8 @@
         "activation_fee_usd": "5",
         "min_days (Eval)": "2"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://daytraders.com/go/madprops?i=1",
       "evidence": "DayTraders Trailing 150K, single-account price",
       "sha256": "89b012e677d871e6c76f27a82289588107c009a1d7435f623a54b7153cece37a"
@@ -1894,8 +1894,8 @@
         "activation_fee_usd": "5",
         "min_days (Eval)": "2"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://daytraders.com/go/madprops?i=1",
       "evidence": "DayTraders Trailing 300K, single-account price",
       "sha256": "89b012e677d871e6c76f27a82289588107c009a1d7435f623a54b7153cece37a"
@@ -1916,8 +1916,8 @@
         "activation_fee_usd": "5",
         "min_days (Eval)": "2"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://daytraders.com/go/madprops?i=1",
       "evidence": "DayTraders EOD 25K, single-account price",
       "sha256": "89b012e677d871e6c76f27a82289588107c009a1d7435f623a54b7153cece37a"
@@ -1938,8 +1938,8 @@
         "activation_fee_usd": "5",
         "min_days (Eval)": "2"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://daytraders.com/go/madprops?i=1",
       "evidence": "DayTraders EOD 50K, single-account price",
       "sha256": "89b012e677d871e6c76f27a82289588107c009a1d7435f623a54b7153cece37a"
@@ -1960,8 +1960,8 @@
         "activation_fee_usd": "5",
         "min_days (Eval)": "2"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://daytraders.com/go/madprops?i=1",
       "evidence": "DayTraders EOD 150K, single-account price",
       "sha256": "89b012e677d871e6c76f27a82289588107c009a1d7435f623a54b7153cece37a"
@@ -1982,8 +1982,8 @@
         "activation_fee_usd": "5",
         "min_days (Eval)": "2"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://daytraders.com/go/madprops?i=1",
       "evidence": "DayTraders EOD 300K, single-account price",
       "sha256": "89b012e677d871e6c76f27a82289588107c009a1d7435f623a54b7153cece37a"
@@ -2004,8 +2004,8 @@
         "activation_fee_usd": "5",
         "min_days (Eval)": "2"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://daytraders.com/go/madprops?i=1",
       "evidence": "DayTraders Static 25K, single-account price",
       "sha256": "89b012e677d871e6c76f27a82289588107c009a1d7435f623a54b7153cece37a"
@@ -2026,8 +2026,8 @@
         "activation_fee_usd": "5",
         "min_days (Eval)": "2"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://daytraders.com/go/madprops?i=1",
       "evidence": "DayTraders Static 50K, single-account price",
       "sha256": "89b012e677d871e6c76f27a82289588107c009a1d7435f623a54b7153cece37a"
@@ -2048,8 +2048,8 @@
         "activation_fee_usd": "5",
         "min_days (Eval)": "2"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://daytraders.com/go/madprops?i=1",
       "evidence": "DayTraders Static 100K, single-account price",
       "sha256": "89b012e677d871e6c76f27a82289588107c009a1d7435f623a54b7153cece37a"
@@ -2070,8 +2070,8 @@
         "activation_fee_usd": "5",
         "min_days (Eval)": "2"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://daytraders.com/go/madprops?i=1",
       "evidence": "DayTraders Static 150K, single-account price",
       "sha256": "89b012e677d871e6c76f27a82289588107c009a1d7435f623a54b7153cece37a"
@@ -2093,11 +2093,11 @@
         "discount_pct": "30",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://api.thelegendstrading.com/shop/plans?purchasableOnly=true&broker=Tradovate",
       "evidence": "Legends Apprentice 50K (monthly), regular 59, sale 41.3, code LTG 30%",
-      "sha256": "0d3cc2732923b3adb0fd71da3ecb0dfa7c5e70ec49ac94717f55a2deaedc30e9"
+      "sha256": "dc251721c32bbdb0443d8fd6452f5895b1fa95bf926a41b035b76e8273f7a186"
     },
     {
       "key": "legends-trading-apprentice-100k",
@@ -2116,11 +2116,11 @@
         "discount_pct": "30",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://api.thelegendstrading.com/shop/plans?purchasableOnly=true&broker=Tradovate",
       "evidence": "Legends Apprentice 100K (monthly), regular 107, sale 74.9, code LTG 30%",
-      "sha256": "0d3cc2732923b3adb0fd71da3ecb0dfa7c5e70ec49ac94717f55a2deaedc30e9"
+      "sha256": "dc251721c32bbdb0443d8fd6452f5895b1fa95bf926a41b035b76e8273f7a186"
     },
     {
       "key": "legends-trading-apprentice-150k",
@@ -2139,11 +2139,11 @@
         "discount_pct": "30",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://api.thelegendstrading.com/shop/plans?purchasableOnly=true&broker=Tradovate",
       "evidence": "Legends Apprentice 150K (monthly), regular 138, sale 96.6, code LTG 30%",
-      "sha256": "0d3cc2732923b3adb0fd71da3ecb0dfa7c5e70ec49ac94717f55a2deaedc30e9"
+      "sha256": "dc251721c32bbdb0443d8fd6452f5895b1fa95bf926a41b035b76e8273f7a186"
     },
     {
       "key": "legends-trading-elite-50k",
@@ -2159,14 +2159,14 @@
       "values": {
         "eval_cost_usd": "120",
         "discount_code": "LTG",
-        "discount_pct": "25",
+        "discount_pct": "35",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://api.thelegendstrading.com/shop/plans?purchasableOnly=true&broker=Tradovate",
-      "evidence": "Legends Elite 50K, regular 120, sale 90.0, code LTG 25%",
-      "sha256": "0d3cc2732923b3adb0fd71da3ecb0dfa7c5e70ec49ac94717f55a2deaedc30e9"
+      "evidence": "Legends Elite 50K, regular 120, sale 78.0, code LTG 35%",
+      "sha256": "dc251721c32bbdb0443d8fd6452f5895b1fa95bf926a41b035b76e8273f7a186"
     },
     {
       "key": "legends-trading-elite-100k",
@@ -2182,14 +2182,14 @@
       "values": {
         "eval_cost_usd": "200",
         "discount_code": "LTG",
-        "discount_pct": "25",
+        "discount_pct": "35",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://api.thelegendstrading.com/shop/plans?purchasableOnly=true&broker=Tradovate",
-      "evidence": "Legends Elite 100K, regular 200, sale 150.0, code LTG 25%",
-      "sha256": "0d3cc2732923b3adb0fd71da3ecb0dfa7c5e70ec49ac94717f55a2deaedc30e9"
+      "evidence": "Legends Elite 100K, regular 200, sale 130.0, code LTG 35%",
+      "sha256": "dc251721c32bbdb0443d8fd6452f5895b1fa95bf926a41b035b76e8273f7a186"
     },
     {
       "key": "legends-trading-elite-150k",
@@ -2205,14 +2205,14 @@
       "values": {
         "eval_cost_usd": "270",
         "discount_code": "LTG",
-        "discount_pct": "25",
+        "discount_pct": "35",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://api.thelegendstrading.com/shop/plans?purchasableOnly=true&broker=Tradovate",
-      "evidence": "Legends Elite 150K, regular 270, sale 202.5, code LTG 25%",
-      "sha256": "0d3cc2732923b3adb0fd71da3ecb0dfa7c5e70ec49ac94717f55a2deaedc30e9"
+      "evidence": "Legends Elite 150K, regular 270, sale 175.5, code LTG 35%",
+      "sha256": "dc251721c32bbdb0443d8fd6452f5895b1fa95bf926a41b035b76e8273f7a186"
     },
     {
       "key": "mffu-builder-25k",
@@ -2231,11 +2231,11 @@
         "discount_pct": "50",
         "discounted_eval_usd": "52.5"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://myfundedfutures.com/",
       "evidence": "MFFU Builder NoneK, price 105, coupon fiftyoff 50%",
-      "sha256": "13924ec08f9d31733928e77061a2fe2f9b575fcc58cdd1bdcf22bc08383baba6"
+      "sha256": "de0aac736f376aebaf6dd3ebcfd9429757ebf58a7d39daa3b22ce29152361aff"
     },
     {
       "key": "mffu-builder-50k",
@@ -2254,11 +2254,11 @@
         "discount_pct": "50",
         "discounted_eval_usd": "76.5"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://myfundedfutures.com/",
       "evidence": "MFFU Builder NoneK, price 153, coupon fiftyoff 50%",
-      "sha256": "13924ec08f9d31733928e77061a2fe2f9b575fcc58cdd1bdcf22bc08383baba6"
+      "sha256": "de0aac736f376aebaf6dd3ebcfd9429757ebf58a7d39daa3b22ce29152361aff"
     },
     {
       "key": "mffu-builder-100k",
@@ -2277,11 +2277,11 @@
         "discount_pct": "50",
         "discounted_eval_usd": "141"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://myfundedfutures.com/",
       "evidence": "MFFU Builder NoneK, price 282, coupon fiftyoff 50%",
-      "sha256": "13924ec08f9d31733928e77061a2fe2f9b575fcc58cdd1bdcf22bc08383baba6"
+      "sha256": "de0aac736f376aebaf6dd3ebcfd9429757ebf58a7d39daa3b22ce29152361aff"
     },
     {
       "key": "mffu-builder-150k",
@@ -2300,11 +2300,11 @@
         "discount_pct": "50",
         "discounted_eval_usd": "199"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://myfundedfutures.com/",
       "evidence": "MFFU Builder NoneK, price 398, coupon fiftyoff 50%",
-      "sha256": "13924ec08f9d31733928e77061a2fe2f9b575fcc58cdd1bdcf22bc08383baba6"
+      "sha256": "de0aac736f376aebaf6dd3ebcfd9429757ebf58a7d39daa3b22ce29152361aff"
     },
     {
       "key": "mffu-rapid-25k",
@@ -2323,11 +2323,11 @@
         "discount_pct": "50",
         "discounted_eval_usd": "72.5"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://myfundedfutures.com/",
       "evidence": "MFFU Rapid NoneK, price 145, coupon fiftyoff 50%",
-      "sha256": "13924ec08f9d31733928e77061a2fe2f9b575fcc58cdd1bdcf22bc08383baba6"
+      "sha256": "de0aac736f376aebaf6dd3ebcfd9429757ebf58a7d39daa3b22ce29152361aff"
     },
     {
       "key": "mffu-rapid-50k",
@@ -2346,11 +2346,11 @@
         "discount_pct": "50",
         "discounted_eval_usd": "104.5"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://myfundedfutures.com/",
       "evidence": "MFFU Rapid NoneK, price 209, coupon fiftyoff 50%",
-      "sha256": "13924ec08f9d31733928e77061a2fe2f9b575fcc58cdd1bdcf22bc08383baba6"
+      "sha256": "de0aac736f376aebaf6dd3ebcfd9429757ebf58a7d39daa3b22ce29152361aff"
     },
     {
       "key": "mffu-rapid-100k",
@@ -2369,11 +2369,11 @@
         "discount_pct": "50",
         "discounted_eval_usd": "178"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://myfundedfutures.com/",
       "evidence": "MFFU Rapid NoneK, price 356, coupon fiftyoff 50%",
-      "sha256": "13924ec08f9d31733928e77061a2fe2f9b575fcc58cdd1bdcf22bc08383baba6"
+      "sha256": "de0aac736f376aebaf6dd3ebcfd9429757ebf58a7d39daa3b22ce29152361aff"
     },
     {
       "key": "mffu-rapid-150k",
@@ -2392,11 +2392,11 @@
         "discount_pct": "50",
         "discounted_eval_usd": "231.5"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://myfundedfutures.com/",
       "evidence": "MFFU Rapid NoneK, price 463, coupon fiftyoff 50%",
-      "sha256": "13924ec08f9d31733928e77061a2fe2f9b575fcc58cdd1bdcf22bc08383baba6"
+      "sha256": "de0aac736f376aebaf6dd3ebcfd9429757ebf58a7d39daa3b22ce29152361aff"
     },
     {
       "key": "mffu-rapid-eod-25k",
@@ -2415,11 +2415,11 @@
         "discount_pct": "50",
         "discounted_eval_usd": "81"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://myfundedfutures.com/",
       "evidence": "MFFU Rapid EOD NoneK, price 162, coupon fiftyoff 50%",
-      "sha256": "13924ec08f9d31733928e77061a2fe2f9b575fcc58cdd1bdcf22bc08383baba6"
+      "sha256": "de0aac736f376aebaf6dd3ebcfd9429757ebf58a7d39daa3b22ce29152361aff"
     },
     {
       "key": "mffu-rapid-eod-50k",
@@ -2438,11 +2438,11 @@
         "discount_pct": "50",
         "discounted_eval_usd": "137.5"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://myfundedfutures.com/",
       "evidence": "MFFU Rapid EOD NoneK, price 275, coupon fiftyoff 50%",
-      "sha256": "13924ec08f9d31733928e77061a2fe2f9b575fcc58cdd1bdcf22bc08383baba6"
+      "sha256": "de0aac736f376aebaf6dd3ebcfd9429757ebf58a7d39daa3b22ce29152361aff"
     },
     {
       "key": "mffu-pro-50k",
@@ -2461,11 +2461,11 @@
         "discount_pct": "50",
         "discounted_eval_usd": "132.5"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://myfundedfutures.com/",
       "evidence": "MFFU Pro NoneK, price 265, coupon fiftyoff 50%",
-      "sha256": "13924ec08f9d31733928e77061a2fe2f9b575fcc58cdd1bdcf22bc08383baba6"
+      "sha256": "de0aac736f376aebaf6dd3ebcfd9429757ebf58a7d39daa3b22ce29152361aff"
     },
     {
       "key": "mffu-pro-100k",
@@ -2484,11 +2484,11 @@
         "discount_pct": "50",
         "discounted_eval_usd": "200.5"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://myfundedfutures.com/",
       "evidence": "MFFU Pro NoneK, price 401, coupon fiftyoff 50%",
-      "sha256": "13924ec08f9d31733928e77061a2fe2f9b575fcc58cdd1bdcf22bc08383baba6"
+      "sha256": "de0aac736f376aebaf6dd3ebcfd9429757ebf58a7d39daa3b22ce29152361aff"
     },
     {
       "key": "mffu-pro-150k",
@@ -2507,11 +2507,11 @@
         "discount_pct": "50",
         "discounted_eval_usd": "278.5"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://myfundedfutures.com/",
       "evidence": "MFFU Pro NoneK, price 557, coupon fiftyoff 50%",
-      "sha256": "13924ec08f9d31733928e77061a2fe2f9b575fcc58cdd1bdcf22bc08383baba6"
+      "sha256": "de0aac736f376aebaf6dd3ebcfd9429757ebf58a7d39daa3b22ce29152361aff"
     },
     {
       "key": "phidias-express-to-live-25k",
@@ -2529,11 +2529,11 @@
         "discount_pct": "75",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://phidiaspropfirm.com/",
       "evidence": "Phidias e2l_25k one-time, regular 277, code LOCKIN80 75% (OTP)",
-      "sha256": "0fa97ee7e810f07011698e6209ec849c2b3d7b41b2b5436150081b87565bc191"
+      "sha256": "06aabe090f65a7f73fa6a83f7f20262c4c8590ab9a40806e0388d1fa1e045955"
     },
     {
       "key": "phidias-express-to-live-50k",
@@ -2551,11 +2551,11 @@
         "discount_pct": "80",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://phidiaspropfirm.com/",
       "evidence": "Phidias e2l_50k one-time, regular 723, code LOCKIN80 80% (OTP)",
-      "sha256": "0fa97ee7e810f07011698e6209ec849c2b3d7b41b2b5436150081b87565bc191"
+      "sha256": "06aabe090f65a7f73fa6a83f7f20262c4c8590ab9a40806e0388d1fa1e045955"
     },
     {
       "key": "phidias-express-to-live-100k",
@@ -2573,11 +2573,11 @@
         "discount_pct": "80",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://phidiaspropfirm.com/",
       "evidence": "Phidias e2l_100k one-time, regular 900, code LOCKIN80 80% (OTP)",
-      "sha256": "0fa97ee7e810f07011698e6209ec849c2b3d7b41b2b5436150081b87565bc191"
+      "sha256": "06aabe090f65a7f73fa6a83f7f20262c4c8590ab9a40806e0388d1fa1e045955"
     },
     {
       "key": "phidias-express-to-live-150k",
@@ -2595,11 +2595,11 @@
         "discount_pct": "80",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://phidiaspropfirm.com/",
       "evidence": "Phidias e2l_150k one-time, regular 1125, code LOCKIN80 80% (OTP)",
-      "sha256": "0fa97ee7e810f07011698e6209ec849c2b3d7b41b2b5436150081b87565bc191"
+      "sha256": "06aabe090f65a7f73fa6a83f7f20262c4c8590ab9a40806e0388d1fa1e045955"
     },
     {
       "key": "phidias-fundamental-50k",
@@ -2617,11 +2617,11 @@
         "discount_pct": "80",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://phidiaspropfirm.com/",
       "evidence": "Phidias fundamental_50k one-time, regular 580, code LOCKIN80 80% (OTP)",
-      "sha256": "0fa97ee7e810f07011698e6209ec849c2b3d7b41b2b5436150081b87565bc191"
+      "sha256": "06aabe090f65a7f73fa6a83f7f20262c4c8590ab9a40806e0388d1fa1e045955"
     },
     {
       "key": "phidias-fundamental-100k",
@@ -2639,11 +2639,11 @@
         "discount_pct": "80",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://phidiaspropfirm.com/",
       "evidence": "Phidias fundamental_100k one-time, regular 723, code LOCKIN80 80% (OTP)",
-      "sha256": "0fa97ee7e810f07011698e6209ec849c2b3d7b41b2b5436150081b87565bc191"
+      "sha256": "06aabe090f65a7f73fa6a83f7f20262c4c8590ab9a40806e0388d1fa1e045955"
     },
     {
       "key": "phidias-fundamental-150k",
@@ -2661,11 +2661,11 @@
         "discount_pct": "80",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://phidiaspropfirm.com/",
       "evidence": "Phidias fundamental_150k one-time, regular 863, code LOCKIN80 80% (OTP)",
-      "sha256": "0fa97ee7e810f07011698e6209ec849c2b3d7b41b2b5436150081b87565bc191"
+      "sha256": "06aabe090f65a7f73fa6a83f7f20262c4c8590ab9a40806e0388d1fa1e045955"
     },
     {
       "key": "phidias-premium-50k",
@@ -2683,11 +2683,11 @@
         "discount_pct": "80",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://phidiaspropfirm.com/",
       "evidence": "Phidias premium_50k one-time, regular 723, code LOCKIN80 80% (OTP)",
-      "sha256": "0fa97ee7e810f07011698e6209ec849c2b3d7b41b2b5436150081b87565bc191"
+      "sha256": "06aabe090f65a7f73fa6a83f7f20262c4c8590ab9a40806e0388d1fa1e045955"
     },
     {
       "key": "phidias-premium-100k",
@@ -2705,11 +2705,11 @@
         "discount_pct": "80",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://phidiaspropfirm.com/",
       "evidence": "Phidias premium_100k one-time, regular 900, code LOCKIN80 80% (OTP)",
-      "sha256": "0fa97ee7e810f07011698e6209ec849c2b3d7b41b2b5436150081b87565bc191"
+      "sha256": "06aabe090f65a7f73fa6a83f7f20262c4c8590ab9a40806e0388d1fa1e045955"
     },
     {
       "key": "phidias-premium-150k",
@@ -2727,11 +2727,11 @@
         "discount_pct": "80",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://phidiaspropfirm.com/",
       "evidence": "Phidias premium_150k one-time, regular 1123, code LOCKIN80 80% (OTP)",
-      "sha256": "0fa97ee7e810f07011698e6209ec849c2b3d7b41b2b5436150081b87565bc191"
+      "sha256": "06aabe090f65a7f73fa6a83f7f20262c4c8590ab9a40806e0388d1fa1e045955"
     },
     {
       "key": "e8-signature-25k",
@@ -2749,11 +2749,11 @@
         "discount_pct": "25",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://e8markets.com/e8-markets-discount-code",
       "evidence": "E8 Signature 25K (e8signature_v_fu), regular 120, code E8 25% (first purchase 25%)",
-      "sha256": "22f9537e0c2607aac8db04d51fec8a60dacf7372ceea1fa82d4a0a1699553ca3"
+      "sha256": "6767a0f926c8fb7fe59f6b388a6b0aa58cd98ca705a4c6d7195b6ffc8f9d440d"
     },
     {
       "key": "e8-signature-50k",
@@ -2771,11 +2771,11 @@
         "discount_pct": "25",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://e8markets.com/e8-markets-discount-code",
       "evidence": "E8 Signature 50K (e8signature_v_fu), regular 170, code E8 25% (first purchase 25%)",
-      "sha256": "22f9537e0c2607aac8db04d51fec8a60dacf7372ceea1fa82d4a0a1699553ca3"
+      "sha256": "6767a0f926c8fb7fe59f6b388a6b0aa58cd98ca705a4c6d7195b6ffc8f9d440d"
     },
     {
       "key": "e8-signature-100k",
@@ -2793,11 +2793,11 @@
         "discount_pct": "25",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://e8markets.com/e8-markets-discount-code",
       "evidence": "E8 Signature 100K (e8signature_v_fu), regular 280, code E8 25% (first purchase 25%)",
-      "sha256": "22f9537e0c2607aac8db04d51fec8a60dacf7372ceea1fa82d4a0a1699553ca3"
+      "sha256": "6767a0f926c8fb7fe59f6b388a6b0aa58cd98ca705a4c6d7195b6ffc8f9d440d"
     },
     {
       "key": "e8-signature-150k",
@@ -2815,11 +2815,11 @@
         "discount_pct": "25",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://e8markets.com/e8-markets-discount-code",
       "evidence": "E8 Signature 150K (e8signature_v_fu), regular 450, code E8 25% (first purchase 25%)",
-      "sha256": "22f9537e0c2607aac8db04d51fec8a60dacf7372ceea1fa82d4a0a1699553ca3"
+      "sha256": "6767a0f926c8fb7fe59f6b388a6b0aa58cd98ca705a4c6d7195b6ffc8f9d440d"
     },
     {
       "key": "e8-zero-max-50k",
@@ -2837,11 +2837,11 @@
         "discount_pct": "35",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://e8markets.com/e8-markets-discount-code",
       "evidence": "E8 Zero MAX 50K (e8zero_max_fu), regular 328, code E8 35% (first purchase 35%)",
-      "sha256": "22f9537e0c2607aac8db04d51fec8a60dacf7372ceea1fa82d4a0a1699553ca3"
+      "sha256": "6767a0f926c8fb7fe59f6b388a6b0aa58cd98ca705a4c6d7195b6ffc8f9d440d"
     },
     {
       "key": "e8-zero-max-100k",
@@ -2859,11 +2859,11 @@
         "discount_pct": "35",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://e8markets.com/e8-markets-discount-code",
       "evidence": "E8 Zero MAX 100K (e8zero_max_fu), regular 588, code E8 35% (first purchase 35%)",
-      "sha256": "22f9537e0c2607aac8db04d51fec8a60dacf7372ceea1fa82d4a0a1699553ca3"
+      "sha256": "6767a0f926c8fb7fe59f6b388a6b0aa58cd98ca705a4c6d7195b6ffc8f9d440d"
     },
     {
       "key": "e8-zero-max-200k",
@@ -2881,11 +2881,11 @@
         "discount_pct": "35",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://e8markets.com/e8-markets-discount-code",
       "evidence": "E8 Zero MAX 200K (e8zero_max_fu), regular 1088, code E8 35% (first purchase 35%)",
-      "sha256": "22f9537e0c2607aac8db04d51fec8a60dacf7372ceea1fa82d4a0a1699553ca3"
+      "sha256": "6767a0f926c8fb7fe59f6b388a6b0aa58cd98ca705a4c6d7195b6ffc8f9d440d"
     },
     {
       "key": "e8-zero-starter-50k",
@@ -2903,11 +2903,11 @@
         "discount_pct": "35",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://e8markets.com/e8-markets-discount-code",
       "evidence": "E8 Zero Starter 50K (e8zero_start_fu), regular 218, code E8 35% (first purchase 35%)",
-      "sha256": "22f9537e0c2607aac8db04d51fec8a60dacf7372ceea1fa82d4a0a1699553ca3"
+      "sha256": "6767a0f926c8fb7fe59f6b388a6b0aa58cd98ca705a4c6d7195b6ffc8f9d440d"
     },
     {
       "key": "e8-zero-starter-100k",
@@ -2925,11 +2925,11 @@
         "discount_pct": "35",
         "discounted_eval_usd": ""
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://e8markets.com/e8-markets-discount-code",
       "evidence": "E8 Zero Starter 100K (e8zero_start_fu), regular 338, code E8 35% (first purchase 35%)",
-      "sha256": "22f9537e0c2607aac8db04d51fec8a60dacf7372ceea1fa82d4a0a1699553ca3"
+      "sha256": "6767a0f926c8fb7fe59f6b388a6b0aa58cd98ca705a4c6d7195b6ffc8f9d440d"
     },
     {
       "key": "traderslaunch-standard-80-100k",
@@ -2947,11 +2947,11 @@
         "activation_fee_usd": "0",
         "ddt": "EOD"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://traderslaunch.com/",
       "evidence": "Traders Launch standard 100K 80% split card, one-time fee 159, no sale shown",
-      "sha256": "571f60b8261584f579c546a1360edf1486c024b8cf39f425f65acdc1db514ecb"
+      "sha256": "8f09a2f7ae21156375fb74d45caa04a0e853a8a577864ce9466e31e8a419cde8"
     },
     {
       "key": "traderslaunch-standard-80-200k",
@@ -2969,11 +2969,11 @@
         "activation_fee_usd": "0",
         "ddt": "EOD"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://traderslaunch.com/",
       "evidence": "Traders Launch standard 200K 80% split card, one-time fee 299, no sale shown",
-      "sha256": "571f60b8261584f579c546a1360edf1486c024b8cf39f425f65acdc1db514ecb"
+      "sha256": "8f09a2f7ae21156375fb74d45caa04a0e853a8a577864ce9466e31e8a419cde8"
     },
     {
       "key": "traderslaunch-standard-80-300k",
@@ -2991,11 +2991,11 @@
         "activation_fee_usd": "0",
         "ddt": "EOD"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://traderslaunch.com/",
       "evidence": "Traders Launch standard 300K 80% split card, one-time fee 599, no sale shown",
-      "sha256": "571f60b8261584f579c546a1360edf1486c024b8cf39f425f65acdc1db514ecb"
+      "sha256": "8f09a2f7ae21156375fb74d45caa04a0e853a8a577864ce9466e31e8a419cde8"
     },
     {
       "key": "traderslaunch-static-60-25k",
@@ -3013,11 +3013,11 @@
         "ddt": "Static",
         "activation_fee_usd": "0"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://traderslaunch.com/",
       "evidence": "Traders Launch Static 25K 60% from offers API, price 119",
-      "sha256": "571f60b8261584f579c546a1360edf1486c024b8cf39f425f65acdc1db514ecb"
+      "sha256": "8f09a2f7ae21156375fb74d45caa04a0e853a8a577864ce9466e31e8a419cde8"
     },
     {
       "key": "traderslaunch-static-60-50k",
@@ -3035,11 +3035,11 @@
         "ddt": "Static",
         "activation_fee_usd": "0"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://traderslaunch.com/",
       "evidence": "Traders Launch Static 50K 60% from offers API, price 239",
-      "sha256": "571f60b8261584f579c546a1360edf1486c024b8cf39f425f65acdc1db514ecb"
+      "sha256": "8f09a2f7ae21156375fb74d45caa04a0e853a8a577864ce9466e31e8a419cde8"
     },
     {
       "key": "traderslaunch-static-60-100k",
@@ -3057,11 +3057,11 @@
         "ddt": "Static",
         "activation_fee_usd": "0"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://traderslaunch.com/",
       "evidence": "Traders Launch Static 100K 60% from offers API, price 479",
-      "sha256": "571f60b8261584f579c546a1360edf1486c024b8cf39f425f65acdc1db514ecb"
+      "sha256": "8f09a2f7ae21156375fb74d45caa04a0e853a8a577864ce9466e31e8a419cde8"
     },
     {
       "key": "traderslaunch-static-80-25k",
@@ -3079,11 +3079,11 @@
         "ddt": "Static",
         "activation_fee_usd": "0"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://traderslaunch.com/",
       "evidence": "Traders Launch Static 25K 80% from offers API, price 149",
-      "sha256": "571f60b8261584f579c546a1360edf1486c024b8cf39f425f65acdc1db514ecb"
+      "sha256": "8f09a2f7ae21156375fb74d45caa04a0e853a8a577864ce9466e31e8a419cde8"
     },
     {
       "key": "traderslaunch-static-80-50k",
@@ -3101,11 +3101,11 @@
         "ddt": "Static",
         "activation_fee_usd": "0"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://traderslaunch.com/",
       "evidence": "Traders Launch Static 50K 80% from offers API, price 299",
-      "sha256": "571f60b8261584f579c546a1360edf1486c024b8cf39f425f65acdc1db514ecb"
+      "sha256": "8f09a2f7ae21156375fb74d45caa04a0e853a8a577864ce9466e31e8a419cde8"
     },
     {
       "key": "traderslaunch-static-80-100k",
@@ -3123,11 +3123,11 @@
         "ddt": "Static",
         "activation_fee_usd": "0"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://traderslaunch.com/",
       "evidence": "Traders Launch Static 100K 80% from offers API, price 599",
-      "sha256": "571f60b8261584f579c546a1360edf1486c024b8cf39f425f65acdc1db514ecb"
+      "sha256": "8f09a2f7ae21156375fb74d45caa04a0e853a8a577864ce9466e31e8a419cde8"
     },
     {
       "key": "traderslaunch-static-90-25k",
@@ -3145,11 +3145,11 @@
         "ddt": "Static",
         "activation_fee_usd": "0"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://traderslaunch.com/",
       "evidence": "Traders Launch Static 25K 90% from offers API, price 169",
-      "sha256": "571f60b8261584f579c546a1360edf1486c024b8cf39f425f65acdc1db514ecb"
+      "sha256": "8f09a2f7ae21156375fb74d45caa04a0e853a8a577864ce9466e31e8a419cde8"
     },
     {
       "key": "traderslaunch-static-90-50k",
@@ -3167,11 +3167,11 @@
         "ddt": "Static",
         "activation_fee_usd": "0"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://traderslaunch.com/",
       "evidence": "Traders Launch Static 50K 90% from offers API, price 339",
-      "sha256": "571f60b8261584f579c546a1360edf1486c024b8cf39f425f65acdc1db514ecb"
+      "sha256": "8f09a2f7ae21156375fb74d45caa04a0e853a8a577864ce9466e31e8a419cde8"
     },
     {
       "key": "traderslaunch-static-90-100k",
@@ -3189,11 +3189,11 @@
         "ddt": "Static",
         "activation_fee_usd": "0"
       },
-      "verifiedAt": "2026-12-06T20:40:07.767567+00:00",
-      "expiresAt": "2026-12-07T14:40:07.767567+00:00",
+      "verifiedAt": "2026-12-07T08:28:25.269527+00:00",
+      "expiresAt": "2026-12-08T02:28:25.269527+00:00",
       "source": "https://traderslaunch.com/",
       "evidence": "Traders Launch Static 100K 90% from offers API, price 679",
-      "sha256": "571f60b8261584f579c546a1360edf1486c024b8cf39f425f65acdc1db514ecb"
+      "sha256": "8f09a2f7ae21156375fb74d45caa04a0e853a8a577864ce9466e31e8a419cde8"
     }
   ],
   "review": [
@@ -4063,11 +4063,11 @@
       "title": "Funded Futures Accounts | Futures Prop Firm | AquaFunded"
     },
     "blue-guardian": {
-      "bytes": 865774,
+      "bytes": 860984,
       "title": "Blue Guardian | Best Instant Funding Prop Firm - Fast Funded Accounts"
     },
     "blusky-trading": {
-      "bytes": 330066,
+      "bytes": 330065,
       "title": "BluSky Trading - The Funded Futures Prop Firm For Serious Traders"
     },
     "bulenox": {
@@ -4079,7 +4079,7 @@
       "title": "Discount Codes & Promo Offers \u00b7 E8Markets"
     },
     "fundednext": {
-      "bytes": 1242982,
+      "bytes": 1243055,
       "title": "FundedNext - Prop Trading Firm for CFDs and Futures"
     },
     "fundedfutures": {
@@ -4087,11 +4087,11 @@
       "title": "FFN Futures Prop Firm | Same-Day Payouts & EOD Drawdown"
     },
     "legendstrading": {
-      "bytes": 23222,
+      "bytes": 23220,
       "title": ""
     },
     "my-funded-futures": {
-      "bytes": 403737,
+      "bytes": 403814,
       "title": "The Premier Futures Prop Firm - My Funded Futures"
     },
     "phidias": {
@@ -4115,7 +4115,7 @@
       "title": "TradeDay 2.0 | Futures Prop Trading & Funded Trader Accounts"
     },
     "traderslaunch": {
-      "bytes": 257047,
+      "bytes": 257123,
       "title": "Traders Launch | Futures Prop Firm & Funded Trading Accounts"
     }
   }
